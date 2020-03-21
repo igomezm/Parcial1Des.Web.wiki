@@ -2,20 +2,18 @@
 # PARCIAL 1 DESARROLLO WEB
 ### Grupo : Ingrid Gómez, Jovi Rodriguez, Wilson Sanchez
 ***
-![](file:///Users/ikgomezm/Documents/curar.png)
+![](https://github.com/igomezm/Parcial1Des.Web/blob/master/act.%20info%20pais%201.png)
 ***
-![](file:///Users/ikgomezm/Documents/act.%20info%20pais%201.png)
+![Actualizar información pais](https://github.com/igomezm/Parcial1Des.Web/blob/master/act.info.pais2.png)
 ***
-![Actualizar información pais](file:///Users/ikgomezm/Documents/act.info.pais2.png)
+![Actualizar información pais](https://github.com/igomezm/Parcial1Des.Web/blob/master/act.%20info.pais3.png)
 ***
-![Actualizar información pais](file:///Users/ikgomezm/Documents/act.info.pais3.png)
+![crear pandemia](https://github.com/igomezm/Parcial1Des.Web/blob/master/crear1.png)
 ***
-![crear pandemia](file:///Users/ikgomezm/Documents/crear1.png)
+![crear pandemia](https://github.com/igomezm/Parcial1Des.Web/blob/master/crear2.png)
 ***
-![crear pandemia](file:///Users/ikgomezm/Documents/crear2.png)
+![Mostrar pandemia](https://raw.githubusercontent.com/igomezm/Parcial1Des.Web/master/Mostrar.png)
 ***
-![Mostrar pandemia](file:///Users/ikgomezm/Documents/Mostrar.png)
-***
-![curar pandemia](file:///Users/ikgomezm/Documents/curar.png)
+![curar pandemia](https://github.com/igomezm/Parcial1Des.Web/blob/master/curar.png) curar pandemia
 
 ***
