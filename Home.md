@@ -1,9 +1,10 @@
 
-# Texto : PARCIAL 1 DESARROLLO WEB
-### Texto : Ingrid Gómez, Jovi Rodriguez, Wilson Sanchez
+# PARCIAL 1 DESARROLLO WEB
+### Grupo : Ingrid Gómez, Jovi Rodriguez, Wilson Sanchez
 ***
 ![](file:///Users/ikgomezm/Documents/curar.png)
-![Actualizar información pais](file:///Users/ikgomezm/Documents/act.%20info%20pais%201.png)
+***
+![](file:///Users/ikgomezm/Documents/act.%20info%20pais%201.png)
 ***
 ![Actualizar información pais](file:///Users/ikgomezm/Documents/act.info.pais2.png)
 ***
@@ -16,3 +17,5 @@
 ![Mostrar pandemia](file:///Users/ikgomezm/Documents/Mostrar.png)
 ***
 ![curar pandemia](file:///Users/ikgomezm/Documents/curar.png)
+
+***
